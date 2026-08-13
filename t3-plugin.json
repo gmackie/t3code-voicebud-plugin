@@ -3,7 +3,7 @@
   "id": "com.t3code.voicebud",
   "displayName": "VoiceBud composer bridge",
   "version": "0.1.0",
-  "runtime": { "kind": "managed-app", "command": ["voicebud-t3-plugin"], "restart": "on-failure" },
+  "runtime": { "kind": "managed-app", "command":["bun","src/stdio.ts"], "restart": "on-failure" },
   "contributes": {
     "commands": [{ "id": "voicebud.bind", "title": "Bind recording to composer" }],
     "hooks": ["thread.created"]
